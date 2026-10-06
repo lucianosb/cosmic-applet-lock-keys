@@ -29,7 +29,7 @@ cargo build --release
 just install
 ```
 
-This installs the binary to `/usr/bin/cosmic-applet-lock-keys` and a
+This installs the binary to `/usr/bin/cosmic-ext-lock-keys` and a
 `.desktop` entry with `X-CosmicApplet=true` so it can be added to the panel
 via COSMIC Settings > Panel > Applets.
 

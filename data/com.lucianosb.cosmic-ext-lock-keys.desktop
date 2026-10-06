@@ -2,10 +2,10 @@
 Name=Lock Keys
 Comment=Indicates Num Lock and Caps Lock state
 Type=Application
-Exec=cosmic-applet-lock-keys
+Exec=cosmic-ext-lock-keys
 Terminal=false
 Categories=Utility;
-Keywords=COSMIC;Applet;NumLock;CapsLock;
+Keywords=Applet;NumLock;CapsLock;keyboard;
 Icon=input-keyboard-symbolic
 StartupNotify=true
 NoDisplay=true

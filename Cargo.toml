@@ -1,9 +1,9 @@
 [package]
-name = "cosmic-applet-lock-keys"
+name = "cosmic-ext-lock-keys"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-description = "COSMIC panel applet that indicates Num Lock and Caps Lock state"
+description = "Panel applet that indicates Num Lock and Caps Lock state"
 homepage = "https://github.com/lucianosb/cosmic-applet-lock-keys"
 repository = "https://github.com/lucianosb/cosmic-applet-lock-keys"
 readme = "README.md"

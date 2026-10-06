@@ -39,7 +39,7 @@ impl cosmic::Application for LockKeysApplet {
     type Message = Message;
     type Executor = cosmic::SingleThreadExecutor;
     type Flags = ();
-    const APP_ID: &'static str = "com.lucianosb.CosmicAppletLockKeys";
+    const APP_ID: &'static str = "com.lucianosb.cosmic-ext-lock-keys";
 
     fn init(core: cosmic::app::Core, _flags: Self::Flags) -> (Self, app::Task<Message>) {
         let app = Self {

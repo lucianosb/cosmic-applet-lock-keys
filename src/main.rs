@@ -5,6 +5,6 @@ mod lock_state;
 
 fn main() -> cosmic::iced::Result {
     tracing_subscriber::fmt::init();
-    tracing::info!("starting cosmic-applet-lock-keys");
+    tracing::info!("starting cosmic-ext-lock-keys");
     app::run()
 }

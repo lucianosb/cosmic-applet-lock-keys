@@ -887,16 +887,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "cosmic-applet-lock-keys"
-version = "0.1.0"
-dependencies = [
- "libcosmic",
- "tokio",
- "tracing",
- "tracing-subscriber",
-]
-
-[[package]]
 name = "cosmic-client-toolkit"
 version = "0.2.0"
 source = "git+https://github.com/pop-os/cosmic-protocols?rev=c0cff4d#c0cff4db14c37ed954983158e4055aa94c7741d9"
@@ -937,6 +927,16 @@ source = "git+https://github.com/pop-os/libcosmic#87ab8179e1bd9880239c340855ae88
 dependencies = [
  "quote",
  "syn 2.0.119",
+]
+
+[[package]]
+name = "cosmic-ext-lock-keys"
+version = "0.1.0"
+dependencies = [
+ "libcosmic",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
 ]
 
 [[package]]
