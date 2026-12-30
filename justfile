@@ -1,5 +1,5 @@
-name := 'cosmic-applet-lock-keys'
-export APPID := 'com.lucianosb.CosmicAppletLockKeys'
+name := 'cosmic-ext-lock-keys'
+export APPID := 'com.lucianosb.cosmic-ext-lock-keys'
 
 rootdir := ''
 prefix := '/usr'
